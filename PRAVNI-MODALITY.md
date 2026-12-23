@@ -1,0 +1,123 @@
+# Právní modality — Komentář k vyhlášce č. 306/2012 Sb., o podmínkách předcházení vzniku a šíření infekčních onemocnění a o hygienických požadavcích na provoz zdravotnických zařízení a vybraných zařízení sociálních služeb
+
+<!-- LOCAL-PRAVNI-MODALITY-GENERATED -->
+
+> Právní modality jsou základní normativní způsoby, jimiž právo působí na chování adresátů: přikazuje, zakazuje, dovoluje, zmocňuje, přiznává oprávnění, ukládá povinnosti a někdy také stabilizuje skutkový či právní stav domněnkou nebo fikcí. Tento dokument mapuje modality napříč komentovaným předpisem. **Metoda:** klasifikace byla provedena výhradně z lokálního doslovného znění vyhlášky citovaného v kapitolách [01-hlaseni-izolace-sterilizace-pradlo-uklid.md](01-hlaseni-izolace-sterilizace-pradlo-uklid.md), [02-prilohy-1-3.md](02-prilohy-1-3.md), [03-priloha-4-dezinfekce-sterilizace.md](03-priloha-4-dezinfekce-sterilizace.md) a [04-prilohy-5-6.md](04-prilohy-5-6.md); každý fragment odkazuje na příslušné ustanovení a kapitolu. Odkaz do e-Sbírky slouží pouze k ověření identity a aktuálního veřejného znění téhož ustanovení, nikoli jako další obsahový zdroj. Hodnotové souvislosti shrnuje [ZASADY.md](ZASADY.md).
+
+**Oficiální znění komentovaného předpisu:** [306/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/306)
+
+Výběr obsahuje 42 reprezentativních fragmentů zachycených napříč paragrafovou částí i přílohami č. 2 až 5; zachyceny jsou příkazy, zákazy, dovolení, zmocnění, oprávnění a povinnosti, jakož i domněnky, fikce, legální definice a účinkové konstrukce. Jde o mapu normativních signálů, nikoli o náhradu výkladu celé věty: konečnou kvalifikaci vždy určuje adresát, hypotéza, právní následek a systematický kontext ustanovení. U prováděcího předpisu je navíc třeba mít na paměti, že každá modalita vyhlášky je jen konkretizací povinnosti nebo oprávnění založeného zákonem č. 258/2000 Sb., o ochraně veřejného zdraví (dále „zákon“).
+
+## Teorie právních modalit
+
+Nauka rozlišuje **objektivní modality právní regulace** — tedy způsoby, jimiž objektivní právo normuje chování adresátů:
+
+- **příkaz** („musí", „je nutno", „je třeba" a v legislativně obvyklém tvaru i prostý indikativ nebo pasivum, kterým se ukládá aktivní jednání — „podává", „se provádí", „se dezinfikuje", „vytvoří") ukládá aktivní chování; jeho nesplnění je porušením právní povinnosti, v této vyhlášce zpravidla sankcionovaným jako přestupek podle § 92j zákona;
+- **zákaz** („nesmí", „je nepřípustné", „nelze", „se neukládají", „není důvodem") vyžaduje zdržení se určitého jednání nebo vylučuje určitý postup či důvod;
+- **dovolení** („lze", „je možné", „výjimku lze připustit") otevírá prostor volby, popřípadě stanoví, že určité jednání je přípustné za stanovených podmínek; ve vyhlášce má často podobu úzce vymezené výjimky z jinak přísného pravidla;
+- **zmocnění** je kompetenční norma: neurčuje jen chování adresáta, ale svěřuje určité osobě (lékaři, pověřeným osobám, provozovateli prostřednictvím provozního řádu) pravomoc autoritativně rozhodnout, určit podrobnosti nebo vykonat kontrolu.
+
+Vedle objektivních modalit stojí **subjektivní modality**: **oprávnění** a **povinnost**. Jsou korelativní — povinnosti poskytovatele (např. aktivně nabídnout vyšetření nebo přijmout kolonizovaného pacienta) odpovídá oprávnění pacienta, povinnosti laboratoře hlásit nález odpovídá potřeba odesílajícího poskytovatele a orgánu ochrany veřejného zdraví.
+
+Zvláštní skupinou jsou **domněnky, fikce a účinkové konstrukce**. Vyhláška jich využívá zejména v technických přílohách: formule „se považují za splněné, pokud je postupováno alespoň podle určených norem" zakládá domněnku splnění požadavku, formule „se považují za kontaminované" preventivní fikci kontaminace a formule „se rozumí" legální definice. Účinkové konstrukce obsahují závěrečná ustanovení (zrušení předchozí vyhlášky, účinnost).
+
+## Příkaz
+
+Příkazová modalita je ve vyhlášce dominantní. Soustřeďuje se na ohlašovací povinnosti, na povinnou izolaci, na četnosti výměny prádla a úklidu, na hygienu rukou a na systém zabezpečení kvality sterilizace.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [§ 1 odst. 3](https://e-sbirka.gov.cz/sb/2012/306#par_1)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | podává bezodkladně | „Hlášení o infekčních onemocněních podává poskytovatel zdravotních služeb bezodkladně orgánu ochrany veřejného zdraví příslušnému podle místa výskytu infekčního onemocnění.“ | Ukládá ohlašovací povinnost s lhůtou „bezodkladně" a místní příslušností podle místa výskytu; konkretizuje § 62 odst. 1 zákona. |
+| [§ 3](https://e-sbirka.gov.cz/sb/2012/306#par_3)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | musí být vždy nařízena | „V případě výskytu infekčních onemocnění uvedených v bodech 1 až 15 přílohy č. 2 k této vyhlášce musí být vždy nařízena izolace a léčení na infekčním oddělení, popřípadě oddělení tuberkulózy zdravotnického zařízení lůžkové péče.“ | Vylučuje úvahu poskytovatele o formě izolace u nejzávažnějších onemocnění; provádí § 45 odst. 3 větu první zákona. |
+| [§ 9 odst. 1](https://e-sbirka.gov.cz/sb/2012/306#par_9)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | se provádí, nejméně však | „Výměna osobního prádla a lůžkovin pacienta ve zdravotnických zařízeních se provádí podle potřeby, nejméně však jednou týdně, vždy po kontaminaci a po operačním výkonu, popřípadě převazu a vždy po propuštění nebo přeložení pacienta.“ | Stanoví minimální četnost a obligatorní okamžiky výměny prádla ve zdravotnických zařízeních. |
+| [§ 10 odst. 1](https://e-sbirka.gov.cz/sb/2012/306#par_10)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | se provádí denně | „Úklid všech prostor zdravotnických zařízení a vybraných zařízení sociálních služeb se provádí denně na vlhko, v případě potřeby i častěji.“ | Ukládá denní úklid na vlhko jako základní standard pro všechny prostory. |
+| [příloha č. 3 písm. g)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | musí provést | „hygienickou dezinfekci rukou musí provést vždy po kontaktu s infekčním materiálem“ | Ukládá zdravotnickým pracovníkům hygienickou dezinfekci rukou; navazující výčet situací je kumulativní. |
+| [příloha č. 4 oddíl IV.I bod 2](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | vytvoří, dokumentuje, zavede a udržuje | „Pro sterilizování zdravotnických prostředků poskytovatel zdravotních služeb vytvoří, dokumentuje, zavede a udržuje certifikovaný systém zabezpečení kvality sterilizace včetně systému řízeného uvolňování zdravotnických prostředků.“ | Ukládá poskytovateli systémovou povinnost zajistit certifikovaný systém kvality sterilizace. |
+
+## Zákaz
+
+Zákazová modalita vymezuje hranici nepřípustného jednání. Ve vyhlášce chrání zejména asepsi (šperky, jednorázové pomůcky, kryty jehel), bezpečnost sterilizace a nakládání s nebezpečným odpadem; zvláštní podobu má zákaz odmítnutí pacienta pro kolonizaci.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [příloha č. 3 písm. c)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | nesmí | „na pracovištích, kde je prováděna chirurgická nebo hygienická dezinfekce rukou, nesmí zdravotničtí pracovníci nosit na rukou žádné šperky“ | Absolutní zákaz šperků na rukou na pracovištích s dezinfekcí rukou; v operačních provozech jej doplňuje zákaz hodinek. |
+| [příloha č. 3 písm. p)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | se nesmí | „Jednorázové pomůcky se nesmí opakovaně používat ani po jejich sterilizaci“ | Vylučuje opakované použití jednorázových pomůcek bez ohledu na případné dodatečné ošetření. |
+| [příloha č. 3 písm. r)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | je nepřípustné | „Vracení krytů na použité jehly je s výjimkou inzulinových per nepřípustné“ | Zákaz rekapování chrání personál před poraněním kontaminovanou jehlou; jedinou výjimkou jsou inzulinová pera. |
+| [příloha č. 3 písm. i)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | není důvodem | „Kolonizace pacienta nebo klienta multirezistentními mikroorganismy není důvodem k odmítnutí hospitalizace pacienta“ | Vylučuje kolonizaci jako důvod odmítnutí hospitalizace nebo přijetí klienta; riziko se řeší bariérovým ošetřováním (§ 7 odst. 6). |
+| [§ 10 odst. 5](https://e-sbirka.gov.cz/sb/2012/306#par_10)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | se neukládají | „Nebezpečné odpady se neukládají do papírových obalů.“ | Zakazuje nevhodný typ obalu pro nebezpečný odpad; doplňuje pozitivní požadavky na obaly v téže větě odstavce. |
+| [příloha č. 4 oddíl IV.III bod 6.1.1.5](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | nesmí být používán | „Flash sterilizační cyklus nesmí být používán pro zdravotnické prostředky s dutinou.“ | Vylučuje zkrácený sterilizační cyklus u prostředků s dutinou, kde by nebyl zaručen průnik sterilizačního média. |
+| [příloha č. 4 oddíl IV.VIII bod 1 písm. a)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | nelze | „pro splnění této podmínky nelze provádět sterilizaci po pracovní době, kdy personál není přítomen“ | Zakazuje sterilizaci bez přítomnosti personálu, neboť jinak nelze splnit povinnost monitorovat průběh cyklu. |
+| [příloha č. 5 část A](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](04-prilohy-5-6.md) | se nesmí klasifikovat | „Materiály, které přicházejí do přímého styku s operační ránou, se nesmí klasifikovat jako prádlo.“ | Kvalifikační zákaz: materiály v přímém styku s operační ránou nelze podřadit pod režim prádla (srov. část E bod 7). |
+| [příloha č. 5 část E bod 1](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](04-prilohy-5-6.md) | nesmí křížit | „Při manipulaci s prádlem v prádelně i při transportu se dopravní a manipulační cesty čistého a použitého prádla nesmí křížit.“ | Zakazuje křížení čistých a nečistých cest v prádelně i při transportu; promítá zásadu oddělení čistého a nečistého provozu. |
+
+## Dovolení
+
+Dovolovací modalita vytváří prostor volby. Ve vyhlášce má zpravidla podobu úzce vymezené výjimky nebo zmírnění jinak přísného pravidla, vázané na charakter pracoviště, typ přístroje nebo použitý přípravek.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [příloha č. 3 písm. b)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | lze použít | „Vyčleněnou pracovní obuv lze použít i pro další pracoviště obdobného charakteru.“ | Zmírňuje požadavek vyčlenění osobních ochranných pracovních prostředků pro vlastní oddělení u pracovní obuvi. |
+| [příloha č. 3 písm. d)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | lze používat pouze | „mobilní telefony lze používat pouze ve vyhrazených prostorech operačních sálů“ | Dovolení s místním omezením: použití telefonů na operačních sálech je přípustné jen ve vyhrazených prostorech. |
+| [§ 10 odst. 2](https://e-sbirka.gov.cz/sb/2012/306#par_10)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | lze používat | „Při úklidu ostatních prostorů lze používat běžné čisticí přípravky.“ | Mimo vyjmenovaná riziková pracoviště není dezinfekční přípravek s virucidním účinkem povinný. |
+| [§ 10 odst. 5](https://e-sbirka.gov.cz/sb/2012/306#par_10)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | je možné nejdéle | „Soustřeďování nebezpečného infekčního a anatomického odpadu před jeho konečným zpracováním je možné nejdéle 3 dny“ | Dovoluje dočasné soustřeďování odpadu, ale jen v časovém limitu (alternativně 1 měsíc v chlazeném prostoru do 8 °C). |
+| [příloha č. 4 oddíl II.I bod 2 písm. d)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | lze spojit | „Při použití dezinfekčních přípravků s mycími a čistícími vlastnostmi lze spojit etapu čištění a dezinfekce“ | Umožňuje sloučit čištění a dezinfekci do jedné etapy při použití kombinovaného přípravku. |
+| [příloha č. 4 oddíl IV.III bod 6.1.1.3](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | výjimku lze připustit | „Výjimku lze připustit u malých stolních sterilizátorů vybavených pouze sterilizačními cykly typu N.“ | Výjimka z povinného antibakteriálního filtru parních sterilizátorů pro malé stolní přístroje s cykly typu N. |
+| [příloha č. 5 část C bod 3](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](04-prilohy-5-6.md) | je možné | „Počítání prádla je možné ve vyčleněném prostoru za použití osobních ochranných pracovních pomůcek.“ | Prolamuje pravidlo, že se prádlo v místě použití nepočítá (bod 2), za podmínky vyčleněného prostoru a ochranných pomůcek. |
+
+## Zmocnění
+
+Zmocnění je kompetenční modalita. Vyhláška sama žádnému orgánu normotvornou pravomoc nesvěřuje; kompetenční normy v ní určují, kdo autoritativně rozhoduje v konkrétní situaci (lékař), kdo vykonává kontrolu a servis (pověřené osoby) a které podrobnosti přenechává provoznímu řádu.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [příloha č. 2 bod 11](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | rozhoduje | „O nařízení izolace rozhoduje plicní lékař zdravotnického zařízení lůžkové péče.“ | Svěřuje rozhodnutí o izolaci u bakteriologicky ověřené plicní tuberkulózy (bod 11) plicnímu lékaři lůžkového zařízení. |
+| [§ 7 odst. 3 písm. e)](https://e-sbirka.gov.cz/sb/2012/306#par_7)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | považuje-li to lékař za odůvodněné | „osob, které dovršily patnáctý rok věku, přijímaných na jiná než dermatovenerologická oddělení, pokud to lékař považuje za odůvodněné“ | Zakládá odbornou úvahu lékaře o screeningovém vyšetření na syfilis mimo dermatovenerologická oddělení. |
+| [příloha č. 3 písm. u)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](02-prilohy-1-3.md) | určí lékař | „návštěvy u pacientů musí být řízeny s ohledem na provoz, zaměření pracoviště a stav pacienta v době, kterou určí lékař“ | Svěřuje lékaři určení doby návštěv; pravomoc je vázána na provoz, zaměření pracoviště a stav pacienta. |
+| [§ 9 odst. 2](https://e-sbirka.gov.cz/sb/2012/306#par_9)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | je stanovena v provozním řádu | „Ve vybraných zařízeních sociálních služeb se výměna lůžkovin provádí podle potřeby, ale vždy po kontaminaci biologickým materiálem; frekvence obměny je stanovena v provozním řádu zařízení.“ | Přenechává určení frekvence výměny lůžkovin provoznímu řádu zařízení sociálních služeb schvalovanému podle § 15 odst. 2 zákona. |
+| [příloha č. 4 oddíl IV.I bod 4](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | provádějí pouze pověření | „Uvedení sterilizačních přístrojů do provozu, jejich opravy a periodický servis provádějí pouze pověření servisní pracovníci.“ | Vyhrazuje uvedení do provozu, opravy a servis sterilizátorů pověřeným servisním pracovníkům. |
+| [příloha č. 4 oddíl IV.VII bod 3](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | provádějí pověřené osoby | „Kontrolu sterilizace provádějí pověřené osoby (orgány ochrany veřejného zdraví, zdravotní ústavy, držitelé autorizace).“ | Vymezuje okruh osob oprávněných ke kontrole sterilizace. |
+
+## Oprávnění a povinnost
+
+Subjektivní modality popisují právní postavení konkrétních subjektů. Povinnost je ve vyhlášce typicky vyjádřena indikativem („se podrobí", „zaznamenává", „zajistí") nebo formulí „musí", oprávnění korespondujícím prostorem, který musí druhá strana respektovat.
+
+| Ustanovení a pramen | Modalita | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|---|
+| [§ 4](https://e-sbirka.gov.cz/sb/2012/306#par_4)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | povinnost | se podrobí | „Fyzická osoba vykonávající činnosti epidemiologicky závažné se podrobí lékařským prohlídkám a vyšetřením“ | Konkretizuje povinnost fyzické osoby podle § 20 písm. a) zákona v případech onemocnění, podezření z nákazy a epidemiologicky významného kontaktu. |
+| [§ 5 odst. 2](https://e-sbirka.gov.cz/sb/2012/306#par_5)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | povinnost | musí obsahovat | „Žádanka o vyšetření biologického materiálu musí obsahovat jméno, popřípadě jména, příjmení, rodné číslo“ | Stanoví obligatorní náležitosti žádanky nad rámec výčtu v § 62 odst. 3 písm. b) zákona. |
+| [§ 5 odst. 3](https://e-sbirka.gov.cz/sb/2012/306#par_5)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | povinnost | se podává okamžitě | „Hlášení o laboratorním nálezu se podává okamžitě poskytovateli zdravotních služeb, který biologický materiál k vyšetření odeslal.“ | Ukládá laboratoři povinnost, jejímž korelátem je potřeba odesílajícího poskytovatele znát nález bez prodlení. |
+| [§ 7 odst. 2](https://e-sbirka.gov.cz/sb/2012/306#par_7)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | povinnost | zaznamenává | „zaznamenává anamnestické údaje důležité pro možný vznik infekce spojené se zdravotní péčí včetně zjištění cestovní a epidemiologické anamnézy“ | Ukládá přijímajícímu lékaři nebo osobě posuzující zdravotní stav ve vybraném zařízení sociálních služeb povinnost epidemiologické anamnézy. |
+| [§ 7 odst. 4](https://e-sbirka.gov.cz/sb/2012/306#par_7)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | oprávnění | je aktivně nabídnuto | „Této osobě je aktivně nabídnuto vyšetření na infekci HIV.“ | Povinnosti poskytovatele nabídnout vyšetření odpovídá oprávnění pacienta nabídku přijmout nebo odmítnout; povinnost podrobit se vyšetření nevzniká. |
+| [§ 7 odst. 6](https://e-sbirka.gov.cz/sb/2012/306#par_7)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | povinnost | zajistí | „V případě zjištění kolonizace fyzické osoby vysoce rezistentními bakteriemi poskytovatel zdravotních nebo sociálních služeb zajistí bariérový způsob ošetřování.“ | Ukládá poskytovateli povinnost, jejímž korelátem je oprávnění kolonizované osoby být přijata a ošetřována (příloha č. 3 písm. i)). |
+
+## Domněnky, fikce a účinkové konstrukce
+
+Tyto konstrukce nejsou modalitou chování v úzkém smyslu, ale určují, kdy se požadavek považuje za splněný, jak se nakládá s nejistotou o kontaminaci, jak se vymezují technické pojmy a kdy vyhláška nabyla účinnosti a nahradila dosavadní úpravu.
+
+| Ustanovení a pramen | Normativní výraz | Znění (fragment) | Normativní účinek |
+|---|---|---|---|
+| [příloha č. 4 oddíl II.I bod 1 písm. c)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | se považují za splněné | „Tyto požadavky se považují za splněné, pokud je postupováno alespoň podle určených norem“ | Domněnka splnění výsledkového požadavku při postupu podle určených norem (§ 4a zákona č. 22/1997 Sb.); norma sama závazná není a splnění lze prokázat i jinak. |
+| [příloha č. 4 oddíl IV.II bod 3](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | se považují za kontaminované | „Všechny použité nástroje a pomůcky se považují za kontaminované, a jsou-li určeny k opakovanému použití, dekontaminují se ihned po použití.“ | Nevyvratitelná preventivní fikce kontaminace všech použitých nástrojů, z níž plyne povinnost okamžité dekontaminace. |
+| [příloha č. 4 oddíl II.I bod 2 písm. b)](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | se považují za 100% | „při přípravě dezinfekčních roztoků se vychází z toho, že jejich názvy jsou slovní ochranné známky a přípravky se považují za 100%“ | Výpočetní fikce pro ředění: koncentrace pracovního roztoku se počítá z obchodního přípravku jako celku. |
+| [§ 1 odst. 1](https://e-sbirka.gov.cz/sb/2012/306#par_1)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | jsou klasifikovány | „Případy infekčních onemocnění jsou klasifikovány pro potřebu hlášení na“ | Definiční konstrukce tří kategorií případů (možný, pravděpodobný, potvrzený) platná pro účely hlášení. |
+| [příloha č. 4 oddíl IV.III bod 3](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | se rozumí | „Tlakem (kPa, bar) se rozumí tlak absolutní, vztažený k vakuu“ | Legální definice technické veličiny pro čtení sterilizačních parametrů. |
+| [příloha č. 4 oddíl IV.X bod 1](https://e-sbirka.gov.cz/sb/2012/306)<br>[místní znění](03-priloha-4-dezinfekce-sterilizace.md) | se rozumí | „Pojmem validace se rozumí sestavení jednotlivých fází sterilizačního cyklu, jeho dokumentace a potvrzení, že při správné obsluze je zaručena reprodukovatelnost sterilizačního cyklu.“ | Legální definice validace, na niž navazuje požadavek na výsledek a minimální roční frekvence (body 2 a 3). |
+| [§ 11](https://e-sbirka.gov.cz/sb/2012/306#par_11)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | se zrušuje | „Vyhláška č. 195/2005 Sb., kterou se upravují podmínky předcházení vzniku a šíření infekčních onemocnění a hygienické požadavky na provoz zdravotnických zařízení a ústavů sociální péče, se zrušuje.“ | Výslovná derogace dosavadní úpravy, která vylučuje souběžnou aplikaci obou vyhlášek. |
+| [§ 13](https://e-sbirka.gov.cz/sb/2012/306#par_13)<br>[místní znění](01-hlaseni-izolace-sterilizace-pradlo-uklid.md) | nabývá účinnosti | „Tato vyhláška nabývá účinnosti dnem 1. října 2012.“ | Účinková konstrukce určující počátek časové působnosti původního znění; účinnost novel se řídí jejich vlastními ustanoveními. |
+
+## Modality v systému předpisu
+
+V místním znění jsou zachyceny zejména tyto vrstvy: Příkaz, Zákaz, Dovolení, Zmocnění, Oprávnění a povinnost, Domněnky, fikce a účinkové konstrukce. Modality je třeba číst společně: příkazy a povinnosti vytvářejí základní hygienický a ohlašovací standard (bezodkladné hlášení, povinná izolace, četnosti výměny prádla a úklidu, hygiena rukou, systém kvality sterilizace), zákazy vymezují nepřekročitelné hranice asepse a bezpečnosti (šperky, jednorázové pomůcky, rekapování jehel, flash cyklus u prostředků s dutinou, křížení čistých a nečistých cest), dovolení otevírají úzce vymezené výjimky vázané na charakter pracoviště, přístroje nebo přípravku, zmocnění určují, kdo v konkrétní situaci rozhoduje nebo kontroluje (lékař, pověřené osoby) a co se přenechává provoznímu řádu, a domněnky a fikce stabilizují nejistotu — ve prospěch ochrany zdraví u kontaminace a ve prospěch adresáta u postupu podle určených norem.
+
+Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativní výraz. Rozhodující je jeho funkce v systému předpisu, adresát normy, prováděné ustanovení zákona a vazba na zásady shrnuté v [ZASADY.md](ZASADY.md) — zejména na zásadu, že vyhláška může zákonné povinnosti jen konkretizovat.
+
+## Přehledová tabulka modalit
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+|---|---|---|
+| Příkaz | podává bezodkladně; musí být vždy nařízena; se provádí; musí provést; vytvoří, dokumentuje, zavede a udržuje | § 1 odst. 3; § 3; § 9 odst. 1; § 10 odst. 1; příloha č. 3 písm. g); příloha č. 4 oddíl IV.I bod 2 |
+| Zákaz | nesmí; je nepřípustné; není důvodem; se neukládají; nelze | příloha č. 3 písm. c), i), p), r); § 10 odst. 5; příloha č. 4 oddíl IV.III bod 6.1.1.5 a oddíl IV.VIII bod 1 písm. a); příloha č. 5 část A a část E bod 1 |
+| Dovolení | lze; lze používat pouze; je možné nejdéle; výjimku lze připustit | příloha č. 3 písm. b) a d); § 10 odst. 2 a 5; příloha č. 4 oddíl II.I bod 2 písm. d) a oddíl IV.III bod 6.1.1.3; příloha č. 5 část C bod 3 |
+| Zmocnění | rozhoduje; považuje-li to lékař za odůvodněné; určí lékař; je stanovena v provozním řádu; provádějí pověřené osoby | příloha č. 2 bod 11; § 7 odst. 3 písm. e); příloha č. 3 písm. u); § 9 odst. 2; příloha č. 4 oddíl IV.I bod 4 a oddíl IV.VII bod 3 |
+| Oprávnění a povinnost | se podrobí; musí obsahovat; se podává okamžitě; zaznamenává; je aktivně nabídnuto; zajistí | § 4; § 5 odst. 2 a 3; § 7 odst. 2, 4 a 6 |
+| Domněnky, fikce a účinkové konstrukce | se považují za splněné; se považují za kontaminované; se považují za 100 %; se rozumí; se zrušuje; nabývá účinnosti | příloha č. 4 oddíl II.I bod 1 písm. c) a bod 2 písm. b), oddíl IV.II bod 3, oddíl IV.III bod 3, oddíl IV.X bod 1; § 1 odst. 1; § 11; § 13 |
